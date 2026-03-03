@@ -1,2 +1,2 @@
 # Test-Manual-Lambda-Test
-Realice este proyecto para aplicar los conocimientos adquiridos en Test Manuales
+Realize este projeto para aplicar os conhecimentos adquiridos em Testes Manuais.
